@@ -2,6 +2,9 @@ name: daily-crawl
 
 # 每天自动抓取 + 更新网站（GitHub Pages）。不需要自己的电脑开机。
 # 时间是 UTC：01:00 = 北京时间 09:00，10:00 = 北京时间 18:00（GitHub 的定时任务可能延迟十几分钟）
+#
+# 数据库（已收录哪些通知）保存在独立的 data 分支上，由机器人维护；
+# main 分支只放代码，只在你推送时变化。
 
 on:
   schedule:
@@ -24,17 +27,27 @@ env:
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+
+      - name: Restore database from the data branch
+        run: |
+          if git fetch origin data --depth=1; then
+            git checkout FETCH_HEAD -- data/notices.db
+            echo "已恢复 data 分支上的数据库"
+          else
+            echo "data 分支还不存在，使用仓库里自带的数据库"
+          fi
+
       - name: Crawl
         run: python crawl.py
         env:
-          # 在仓库 Settings -> Secrets and variables -> Actions 里按需添加（不填就不推送，网站照常更新）
+          # 推送渠道的密钥：仓库 Settings -> Secrets and variables -> Actions（不填就不推送，网站照常更新）
           SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
           BARK_URL: ${{ secrets.BARK_URL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -42,18 +55,24 @@ jobs:
           WEBHOOK_TYPE: ${{ secrets.WEBHOOK_TYPE }}
           MATHHUB_LLM_API_KEY: ${{ secrets.MATHHUB_LLM_API_KEY }}
           MATHHUB_LLM_MODEL: ${{ secrets.MATHHUB_LLM_MODEL }}
+
       - name: Build static site
         run: python build_static.py
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-      - name: Commit database
+
+      - name: Save database to the data branch
         run: |
+          cp data/notices.db "$RUNNER_TEMP/notices.db"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/notices.db
-          git diff --cached --quiet || git commit -m "crawl: $(date +%F_%H:%M)"
-          git push
+          git fetch origin data --depth=1 && git switch -c data FETCH_HEAD --force || git switch --orphan data
+          mkdir -p data && cp "$RUNNER_TEMP/notices.db" data/notices.db
+          git add -f data/notices.db
+          git commit -m "crawl: $(date +%F_%H:%M)" || echo "数据库没有变化"
+          git push origin data --force
 
   deploy:
     needs: crawl

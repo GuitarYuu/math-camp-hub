@@ -8,7 +8,18 @@
 - **怎么推送**：Server酱（微信）/ Bark（iOS）/ ntfy / 企业微信·钉钉·飞书机器人 / 邮件，配哪个用哪个
 - **怎么用**：手机浏览器打开即可，可"添加到主屏幕"当 App 用；也可部署到 GitHub Pages 长期在线
 
-## 快速开始（Windows）
+## 在线版（已部署，推荐直接用这个）
+
+- **网址：<https://guitaryuu.github.io/math-camp-hub/>** —— 任何手机的浏览器都能打开，可"添加到主屏幕"
+- 源码仓库：<https://github.com/GuitarYuu/math-camp-hub>（公开）
+- 每天北京时间 **09:00、18:00** 由 GitHub 的服务器自动抓取并更新，**不需要电脑开机**
+- 每次运行是否正常：仓库的 [Actions 页面](https://github.com/GuitarYuu/math-camp-hub/actions)
+- 已收录哪些通知（数据库）由机器人保存在仓库的 `data` 分支上；`main` 分支只放代码
+
+在线版目前**还没配推送**（网站照常更新，只是不会主动发消息到手机）。配置方法见下面
+"给在线版配置推送"。下面的"快速开始"是在自己电脑上运行的方法，不感兴趣可以跳过。
+
+## 快速开始（在自己的电脑上运行）
 
 ```bash
 pip install -r requirements.txt
@@ -53,15 +64,36 @@ copy config\settings.example.json config\settings.json
 | **B. Windows 计划任务** | 网站不一定一直开着 | 双击 `register_task.bat`（每天 08:30 / 18:00 运行 `crawl.py`，日志在 `data/crawl.log`）。此时网站用 `python run.py --no-schedule` 启动，避免重复抓 |
 | **C. GitHub Actions + Pages** | 想不靠自己的电脑、随时随地能打开 | 见下 |
 
-### GitHub Actions + Pages（网站长期在线）
+### 在线版的日常维护
 
-1. 新建一个 GitHub 仓库，把本项目推上去（`config/settings.json` 已被 `.gitignore` 排除，不会泄露密钥）。
-2. 仓库 Settings → Pages → Source 选 **GitHub Actions**。
-3. 需要推送的话，在 Settings → Secrets and variables → Actions 里添加对应密钥
-   （`SERVERCHAN_SENDKEY`、`BARK_URL`、`NTFY_TOPIC`、`WEBHOOK_URL`、`WEBHOOK_TYPE`）。
+**给在线版配置推送**（二选一）：
 
-之后每天北京时间 09:00 / 18:00 自动抓取，并把静态网站发布到 `https://<用户名>.github.io/<仓库名>/`。
-仓库里的 `data/notices.db` 用来记住已收录的通知，请一并提交。
+- 命令行（密钥只会输入到 GitHub，不写进任何文件）：
+
+  ```bash
+  "%LOCALAPPDATA%\Programs\GitHub CLI\bin\gh.exe" secret set SERVERCHAN_SENDKEY --repo GuitarYuu/math-camp-hub
+  ```
+
+  按提示粘贴密钥值回车即可。其他渠道同理，变量名见工作流里的注释
+  （`BARK_URL`、`NTFY_TOPIC`、`WEBHOOK_URL`、`WEBHOOK_TYPE`、`MATHHUB_LLM_API_KEY`）。
+- 或网页：仓库 Settings → Secrets and variables → Actions → New repository secret。
+
+**改了代码想让在线版生效**：这台电脑的网络会重置到 github.com 的 git 传输（`git push` 失败），
+所以用项目里的小工具走 GitHub API 推送：
+
+```bash
+git add -A
+git commit -m "说明改了什么"
+python tools/gh_api_push.py --repo GuitarYuu/math-camp-hub
+```
+
+然后在 Actions 页面点一次 **Run workflow**（或等下一次定时）重新发布。
+
+**想部署到另一个 GitHub 账号**：登录后运行 `deploy_github.bat`，按提示输入仓库名即可。
+
+GitHub Actions + Pages 的工作方式：仓库 Settings → Pages 的来源设为 **GitHub Actions**；
+工作流 `.github/workflows/daily-crawl.yml` 每天抓取、构建静态网站并发布，密钥放在仓库的 Actions Secrets 里
+（`config/settings.json` 不上传，`.gitignore` 已排除）。
 
 ## 抓哪些站、怎么加学校
 
