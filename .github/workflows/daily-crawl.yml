@@ -68,7 +68,12 @@ jobs:
           cp data/notices.db "$RUNNER_TEMP/notices.db"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin data --depth=1 && git switch -c data FETCH_HEAD --force || git switch --orphan data
+          git checkout -- .    # 丢弃工作区的改动（数据库已另存），否则无法切换分支
+          if git fetch origin data --depth=1; then
+            git switch -c data FETCH_HEAD --force
+          else
+            git switch --orphan data
+          fi
           mkdir -p data && cp "$RUNNER_TEMP/notices.db" data/notices.db
           git add -f data/notices.db
           git commit -m "crawl: $(date +%F_%H:%M)" || echo "数据库没有变化"
