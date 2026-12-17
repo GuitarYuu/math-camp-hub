@@ -1,0 +1,125 @@
+[
+ {
+  "id": "ruc",
+  "name": "中国人民大学数学学院",
+  "homepage": "http://math.ruc.edu.cn/",
+  "lists": [
+   {
+    "column": "硕士研究生",
+    "url": "http://math.ruc.edu.cn/rcpy/ssyjs/index.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 8,
+    "sample": [
+     {
+      "title": "2025级攻读硕士学位培养方案",
+      "url": "http://math.ruc.edu.cn/rcpy/ssyjs/pyfa2/c3c9f7b30bb64c64a535b3921c707c9c.htm",
+      "date": "2025-12-29"
+     },
+     {
+      "title": "中国人民大学数学学院2026年金融数学与金融计算专业学位研究生招生简章",
+      "url": "http://math.ruc.edu.cn/rcpy/ssyjs/zsxx2/eb90b91c13db4152975403592c4d625d.htm",
+      "date": "2025-09-26"
+     },
+     {
+      "title": "中国人民大学数学学院2025年金融数学与金融计算专业学位研究生招生简章",
+      "url": "http://math.ruc.edu.cn/rcpy/ssyjs/zsxx2/8a111cb804264ba29152753b5ada1cf6.htm",
+      "date": "2024-10-15"
+     }
+    ],
+    "len": 24148
+   },
+   {
+    "column": "博士研究生",
+    "url": "http://math.ruc.edu.cn/rcpy/bsyjs/index.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 5,
+    "sample": [
+     {
+      "title": "2025级攻读数学专业学术学位博士研究生培养方案",
+      "url": "http://math.ruc.edu.cn/rcpy/bsyjs/pyfa3/df71434a07b04acab0c5f3c5259d9a1a.htm",
+      "date": "2025-12-29"
+     },
+     {
+      "title": "2024级攻读直博学位研究生培养方案",
+      "url": "http://math.ruc.edu.cn/rcpy/bsyjs/pyfa3/6dd8308f3fb64ab6aa1438e0a5e74be7.htm",
+      "date": "2024-10-15"
+     },
+     {
+      "title": "2024级攻读博士学位研究生培养方案",
+      "url": "http://math.ruc.edu.cn/rcpy/bsyjs/pyfa3/31370b4ef62545eb9ae50986e4f78c23.htm",
+      "date": "2024-10-15"
+     }
+    ],
+    "len": 20306
+   },
+   {
+    "column": "交流信息",
+    "url": "http://math.ruc.edu.cn/gjjl/jlxx/index.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 12031
+   },
+   {
+    "column": "交流信息>硕士研究生",
+    "url": "http://math.ruc.edu.cn/rcpy/ssyjs/index.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 8,
+    "sample": [
+     {
+      "title": "2025级攻读硕士学位培养方案",
+      "url": "http://math.ruc.edu.cn/rcpy/ssyjs/pyfa2/c3c9f7b30bb64c64a535b3921c707c9c.htm",
+      "date": "2025-12-29"
+     },
+     {
+      "title": "中国人民大学数学学院2026年金融数学与金融计算专业学位研究生招生简章",
+      "url": "http://math.ruc.edu.cn/rcpy/ssyjs/zsxx2/eb90b91c13db4152975403592c4d625d.htm",
+      "date": "2025-09-26"
+     },
+     {
+      "title": "中国人民大学数学学院2025年金融数学与金融计算专业学位研究生招生简章",
+      "url": "http://math.ruc.edu.cn/rcpy/ssyjs/zsxx2/8a111cb804264ba29152753b5ada1cf6.htm",
+      "date": "2024-10-15"
+     }
+    ],
+    "len": 24148
+   },
+   {
+    "column": "交流信息>博士研究生",
+    "url": "http://math.ruc.edu.cn/rcpy/bsyjs/index.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 5,
+    "sample": [
+     {
+      "title": "2025级攻读数学专业学术学位博士研究生培养方案",
+      "url": "http://math.ruc.edu.cn/rcpy/bsyjs/pyfa3/df71434a07b04acab0c5f3c5259d9a1a.htm",
+      "date": "2025-12-29"
+     },
+     {
+      "title": "2024级攻读直博学位研究生培养方案",
+      "url": "http://math.ruc.edu.cn/rcpy/bsyjs/pyfa3/6dd8308f3fb64ab6aa1438e0a5e74be7.htm",
+      "date": "2024-10-15"
+     },
+     {
+      "title": "2024级攻读博士学位研究生培养方案",
+      "url": "http://math.ruc.edu.cn/rcpy/bsyjs/pyfa3/31370b4ef62545eb9ae50986e4f78c23.htm",
+      "date": "2024-10-15"
+     }
+    ],
+    "len": 20306
+   }
+  ],
+  "error": "",
+  "home_items": 27
+ }
+]

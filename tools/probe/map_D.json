@@ -1,0 +1,262 @@
+[
+ {
+  "id": "nwpu",
+  "name": "西北工业大学数学与统计学院",
+  "homepage": "https://math.nwpu.edu.cn/",
+  "lists": [
+   {
+    "column": "招生信息",
+    "url": "https://math.nwpu.edu.cn/rcpy/zsxx/bkszs.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 16,
+    "sample": [
+     {
+      "title": "“重”聚数统，“渝”见新程——数学与统计学院举办2026级重庆籍新生见面会",
+      "url": "https://math.nwpu.edu.cn/info/1452/50007.htm",
+      "date": "2026-11-20"
+     },
+     {
+      "title": "总师摇篮，为国铸剑——数学与统计学院多措并举扎实推进2026年本科招生宣传工作",
+      "url": "https://math.nwpu.edu.cn/info/1452/46457.htm",
+      "date": "2026-07-03"
+     },
+     {
+      "title": "数学与统计学院举行2026年本科招生宣传资格认证培训会",
+      "url": "https://math.nwpu.edu.cn/info/1452/44417.htm",
+      "date": "2026-04-02"
+     }
+    ],
+    "len": 55908
+   },
+   {
+    "column": "通知公告",
+    "url": "https://math.nwpu.edu.cn/xsgz/tz.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 16,
+    "sample": [
+     {
+      "title": "关于西北工业大学数学与统计学院第五届研究生学术论坛通知",
+      "url": "https://mp.weixin.qq.com/s/pye5rdLK7llaBpMq6kluxQ",
+      "date": "2025-11-22"
+     },
+     {
+      "title": "关于选拔西北工业大学数学与统计学院第六届团委、学生会、研究生会、新媒体中心部门负责人的通知",
+      "url": "https://mp.weixin.qq.com/s/YcyxEGL61aY02Pi5q2kaFQ",
+      "date": "2025-05-11"
+     },
+     {
+      "title": "关于开展第五届“独数一智”数学竞赛活动通知",
+      "url": "https://mp.weixin.qq.com/s/AcwJnb5luH2Ug9TftfpiYA",
+      "date": "2025-04-24"
+     }
+    ],
+    "len": 54146
+   },
+   {
+    "column": "研究生培养",
+    "url": "https://math.nwpu.edu.cn/rcpy/yjspy/xk.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 57307
+   },
+   {
+    "column": "科研动态",
+    "url": "https://math.nwpu.edu.cn/kxyj/kydt.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 16,
+    "sample": [
+     {
+      "title": "智能博弈与信息处理团队在预算聚合不可能性研究中取得重要进展",
+      "url": "https://math.nwpu.edu.cn/info/1129/50507.htm",
+      "date": "2026-12-10"
+     },
+     {
+      "title": "数智科学与复杂系统动力学前沿交叉学术研讨会顺利召开",
+      "url": "https://math.nwpu.edu.cn/info/1129/50467.htm",
+      "date": "2026-12-04"
+     },
+     {
+      "title": "数学与统计学院成功举办九章数学交叉学术沙龙，共探数学与生命科学融合前沿",
+      "url": "https://math.nwpu.edu.cn/info/1129/50027.htm",
+      "date": "2026-11-20"
+     }
+    ],
+    "len": 53560
+   },
+   {
+    "column": "国际化动态",
+    "url": "https://math.nwpu.edu.cn/gjhz/gjhdt.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 16,
+    "sample": [
+     {
+      "title": "2026年数学与统计学院第三批国际化领军人才（含本硕博）培养项目申报通知",
+      "url": "https://math.nwpu.edu.cn/info/1321/50397.htm",
+      "date": "2026-12-02"
+     },
+     {
+      "title": "2027第四届中国-巴西数学联合会议（第一轮通知） 2027 4th China-Brazil Joint Mathem",
+      "url": "https://math.nwpu.edu.cn/info/1051/50357.htm",
+      "date": "2026-12-01"
+     },
+     {
+      "title": "匈牙利罗兰大学副校长加博尔·曾普伦来访数学与统计学院",
+      "url": "https://math.nwpu.edu.cn/info/1321/49877.htm",
+      "date": "2026-11-18"
+     }
+    ],
+    "len": 53843
+   },
+   {
+    "column": "党建动态",
+    "url": "https://math.nwpu.edu.cn/dqgz/djdt.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 16,
+    "sample": [
+     {
+      "title": "书香工大｜书香润数理，九章续文脉",
+      "url": "https://mp.weixin.qq.com/s/bYpYcZVmv5dljo4eRPYgUQ",
+      "date": "2026-12-08"
+     },
+     {
+      "title": "急救护航践初心，党员先行担使命——数学与统计学院本科生低年级党支部联合西北工业大学MED协会开展应急救护主题党日活动",
+      "url": "https://math.nwpu.edu.cn/info/1030/50487.htm",
+      "date": "2026-12-05"
+     },
+     {
+      "title": "九章铸魂强根基，深学笃行担使命——数学与统计学院召开党支部书记例会",
+      "url": "https://math.nwpu.edu.cn/info/1030/50387.htm",
+      "date": "2026-12-01"
+     }
+    ],
+    "len": 54155
+   },
+   {
+    "column": "工会动态",
+    "url": "https://math.nwpu.edu.cn/dqgz/ghdt.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 16,
+    "sample": [
+     {
+      "title": "浓情端午 浸润童心——数学与统计学院工会组织开展“探秘端午文化”九章亲子活动",
+      "url": "https://math.nwpu.edu.cn/info/1031/45947.htm",
+      "date": "2026-06-16"
+     },
+     {
+      "title": "妙笔“绘”璀璨，共启“数”新程——数学与统计学院工会组织手绘玻璃杯集体活动",
+      "url": "https://math.nwpu.edu.cn/info/1031/43567.htm",
+      "date": "2026-03-05"
+     },
+     {
+      "title": "数学与统计学院工会组织“情暖冬至·聚力九章”包饺子活动",
+      "url": "https://math.nwpu.edu.cn/info/1031/42227.htm",
+      "date": "2025-12-20"
+     }
+    ],
+    "len": 53850
+   },
+   {
+    "column": "研究生培养>招生信息",
+    "url": "https://math.nwpu.edu.cn/rcpy/zsxx/bkszs.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 16,
+    "sample": [
+     {
+      "title": "“重”聚数统，“渝”见新程——数学与统计学院举办2026级重庆籍新生见面会",
+      "url": "https://math.nwpu.edu.cn/info/1452/50007.htm",
+      "date": "2026-11-20"
+     },
+     {
+      "title": "总师摇篮，为国铸剑——数学与统计学院多措并举扎实推进2026年本科招生宣传工作",
+      "url": "https://math.nwpu.edu.cn/info/1452/46457.htm",
+      "date": "2026-07-03"
+     },
+     {
+      "title": "数学与统计学院举行2026年本科招生宣传资格认证培训会",
+      "url": "https://math.nwpu.edu.cn/info/1452/44417.htm",
+      "date": "2026-04-02"
+     }
+    ],
+    "len": 55908
+   },
+   {
+    "column": "研究生培养>通知公告",
+    "url": "https://math.nwpu.edu.cn/xsgz/tz.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 16,
+    "sample": [
+     {
+      "title": "关于西北工业大学数学与统计学院第五届研究生学术论坛通知",
+      "url": "https://mp.weixin.qq.com/s/pye5rdLK7llaBpMq6kluxQ",
+      "date": "2025-11-22"
+     },
+     {
+      "title": "关于选拔西北工业大学数学与统计学院第六届团委、学生会、研究生会、新媒体中心部门负责人的通知",
+      "url": "https://mp.weixin.qq.com/s/YcyxEGL61aY02Pi5q2kaFQ",
+      "date": "2025-05-11"
+     },
+     {
+      "title": "关于开展第五届“独数一智”数学竞赛活动通知",
+      "url": "https://mp.weixin.qq.com/s/AcwJnb5luH2Ug9TftfpiYA",
+      "date": "2025-04-24"
+     }
+    ],
+    "len": 54146
+   },
+   {
+    "column": "研究生培养>通知公告",
+    "url": "https://math.nwpu.edu.cn/rcpy/bkspy1/tzgg.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 8,
+    "sample": [
+     {
+      "title": "关于举办第六届陕西省大学数学课程教学创新竞赛决赛的通知",
+      "url": "https://math.nwpu.edu.cn/info/1312/48837.htm",
+      "date": "2026-10-20"
+     },
+     {
+      "title": "数学与统计学院2025级本科生导师招聘启事",
+      "url": "https://math.nwpu.edu.cn/info/1312/39227.htm",
+      "date": "2025-09-11"
+     },
+     {
+      "title": "数学与统计学院2023级、2024级本科生导师招聘启示",
+      "url": "https://math.nwpu.edu.cn/info/1312/30557.htm",
+      "date": "2024-11-06"
+     }
+    ],
+    "len": 54081
+   }
+  ],
+  "error": "",
+  "home_items": 6
+ },
+ {
+  "id": "qiuzhen",
+  "name": "清华大学求真书院",
+  "homepage": "https://qiuzhen.tsinghua.edu.cn/",
+  "lists": [],
+  "error": "HTTP 0 ConnectionError: HTTPSConnectionPool(host='qiuzhen.tsinghua.edu.cn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
+ }
+]

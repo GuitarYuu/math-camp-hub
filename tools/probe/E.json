@@ -1,0 +1,210 @@
+{
+  "batch": "E",
+  "sites": [
+    {
+      "name": "保研站",
+      "short": "baoyanzhan",
+      "homepage": "https://baoyanzhan.com/",
+      "status": "ok",
+      "encoding": "utf-8",
+      "list_pages": [
+        {
+          "column": "夏令营",
+          "url": "https://baoyanzhan.com/notices/summer-camp",
+          "extractor_ok": true,
+          "item_count": 74,
+          "list_selector": null,
+          "sample_items": [
+            {
+              "title": "吉林大学 全校类 2026年吉林大学2027年接收优秀应届本科毕业生免试攻读研究生招生简章及专业目录",
+              "url": "https://baoyanzhan.com/notices/5339/2026%E5%B9%B4%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E6%8E%A5%E6%94%B6%E4%BC%98%E7%A7%80%E5%BA%94%E5%B1%8A%E6%9C%AC%E7%A7%91%E6%AF%95%E4%B8%9A%E7%94%9F%E5%85%8D%E8%AF%95%E6%94%BB%E8%AF%BB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0%E5%8F%8A%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95",
+              "date": "2026-09-11"
+            },
+            {
+              "title": "2026年南京航空航天大学数学学院2026年优秀大学生开放日报名通知",
+              "url": "https://baoyanzhan.com/notices/828/2026%E5%B9%B4%E5%8D%97%E4%BA%AC%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6%E5%AD%A6%E9%99%A22026%E5%B9%B4%E4%BC%98%E7%A7%80%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%BC%80%E6%94%BE%E6%97%A5%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5",
+              "date": "2026-09-10"
+            },
+            {
+              "title": "福建师范大学 环境与资源学院、碳中和现代产业学院 2026年福建师范大学环境与资源学院、碳中和现代产业学院2027年接收推荐免试攻读研究生（含直博生）工作方案",
+              "url": "https://baoyanzhan.com/notices/5110/2026%E5%B9%B4%E7%A6%8F%E5%BB%BA%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E7%8E%AF%E5%A2%83%E4%B8%8E%E8%B5%84%E6%BA%90%E5%AD%A6%E9%99%A2%E7%A2%B3%E4%B8%AD%E5%92%8C%E7%8E%B0%E4%BB%A3%E4%BA%A7%E4%B8%9A%E5%AD%A6%E9%99%A22027%E5%B9%B4%E6%8E%A5%E6%94%B6%E6%8E%A8%E8%8D%90%E5%85%8D%E8%AF%95%E6%94%BB%E8%AF%BB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%90%AB%E7%9B%B4%E5%8D%9A%E7%94%9F%E5%B7%A5%E4%BD%9C%E6%96%B9%E6%A1%88",
+              "date": "2026-09-10"
+            }
+          ],
+          "pagination": "?page=2,3,...（每页约 25 条）",
+          "notes": "通用解析器直接可用；条目数含侧栏『该校相关通知』链接，正文列表约 25 条/页"
+        },
+        {
+          "column": "预推免",
+          "url": "https://baoyanzhan.com/notices/pre-recommendation",
+          "extractor_ok": true,
+          "item_count": 81,
+          "list_selector": null,
+          "sample_items": [
+            {
+              "title": "2026年香港中文大学（深圳）高等金融研究院金融学理学硕士项目2027年入学申请正式开启",
+              "url": "https://baoyanzhan.com/notices/3777/2026%E5%B9%B4%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E9%AB%98%E7%AD%89%E9%87%91%E8%9E%8D%E7%A0%94%E7%A9%B6%E9%99%A2%E9%87%91%E8%9E%8D%E5%AD%A6%E7%90%86%E5%AD%A6%E7%A1%95%E5%A3%AB%E9%A1%B9%E7%9B%AE2027%E5%B9%B4%E5%85%A5%E5%AD%A6%E7%94%B3%E8%AF%B7%E6%AD%A3%E5%BC%8F%E5%BC%80%E5%90%AF",
+              "date": "2027-05-20"
+            },
+            {
+              "title": "2026年北京理工大学2027年接收优秀应届本科毕业生推荐免试攻读研究生（含本直博生）办法",
+              "url": "https://baoyanzhan.com/notices/3800/2026%E5%B9%B4%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E6%8E%A5%E6%94%B6%E4%BC%98%E7%A7%80%E5%BA%94%E5%B1%8A%E6%9C%AC%E7%A7%91%E6%AF%95%E4%B8%9A%E7%94%9F%E6%8E%A8%E8%8D%90%E5%85%8D%E8%AF%95%E6%94%BB%E8%AF%BB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%90%AB%E6%9C%AC%E7%9B%B4%E5%8D%9A%E7%94%9F%E5%8A%9E%E6%B3%95",
+              "date": "2026-10-20"
+            },
+            {
+              "title": "2026年天津大学法学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生和直接攻读博士学位研究生招生录取工作办法",
+              "url": "https://baoyanzhan.com/notices/5326/2026%E5%B9%B4%E5%A4%A9%E6%B4%A5%E5%A4%A7%E5%AD%A6%E6%B3%95%E5%AD%A6%E9%99%A22027%E5%B9%B4%E6%8E%A8%E8%8D%90%E4%BC%98%E7%A7%80%E5%BA%94%E5%B1%8A%E6%9C%AC%E7%A7%91%E6%AF%95%E4%B8%9A%E7%94%9F%E5%85%8D%E8%AF%95%E6%94%BB%E8%AF%BB%E7%A1%95%E5%A3%AB%E5%AD%A6%E4%BD%8D%E7%A0%94%E7%A9%B6%E7%94%9F%E5%92%8C%E7%9B%B4%E6%8E%A5%E6%94%BB%E8%AF%BB%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E5%BD%95%E5%8F%96%E5%B7%A5%E4%BD%9C%E5%8A%9E%E6%B3%95",
+              "date": "2026-10-20"
+            }
+          ],
+          "pagination": "?page=2,3,...（每页约 25 条）",
+          "notes": "通用解析器直接可用；条目数含侧栏『该校相关通知』链接，正文列表约 25 条/页"
+        },
+        {
+          "column": "推免",
+          "url": "https://baoyanzhan.com/notices/recommendation",
+          "extractor_ok": true,
+          "item_count": 85,
+          "list_selector": null,
+          "sample_items": [
+            {
+              "title": "2026年中南大学关于2027年接收推荐免试攻读硕士学位研究生工作的通知",
+              "url": "https://baoyanzhan.com/notices/5799/2026%E5%B9%B4%E4%B8%AD%E5%8D%97%E5%A4%A7%E5%AD%A6%E5%85%B3%E4%BA%8E2027%E5%B9%B4%E6%8E%A5%E6%94%B6%E6%8E%A8%E8%8D%90%E5%85%8D%E8%AF%95%E6%94%BB%E8%AF%BB%E7%A1%95%E5%A3%AB%E5%AD%A6%E4%BD%8D%E7%A0%94%E7%A9%B6%E7%94%9F%E5%B7%A5%E4%BD%9C%E7%9A%84%E9%80%9A%E7%9F%A5",
+              "date": "2026-10-20"
+            },
+            {
+              "title": "2026年中南大学2027年选拔优秀应届推免生直接攻博的通知",
+              "url": "https://baoyanzhan.com/notices/5800/2026%E5%B9%B4%E4%B8%AD%E5%8D%97%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E9%80%89%E6%8B%94%E4%BC%98%E7%A7%80%E5%BA%94%E5%B1%8A%E6%8E%A8%E5%85%8D%E7%94%9F%E7%9B%B4%E6%8E%A5%E6%94%BB%E5%8D%9A%E7%9A%84%E9%80%9A%E7%9F%A5",
+              "date": "2026-10-20"
+            },
+            {
+              "title": "2026年安徽大学电气工程与自动化学院2027年接收推荐免试攻读研究生（含直博生）复试录取实施细则",
+              "url": "https://baoyanzhan.com/notices/5805/2026%E5%B9%B4%E5%AE%89%E5%BE%BD%E5%A4%A7%E5%AD%A6%E7%94%B5%E6%B0%94%E5%B7%A5%E7%A8%8B%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E5%AD%A6%E9%99%A22027%E5%B9%B4%E6%8E%A5%E6%94%B6%E6%8E%A8%E8%8D%90%E5%85%8D%E8%AF%95%E6%94%BB%E8%AF%BB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%90%AB%E7%9B%B4%E5%8D%9A%E7%94%9F%E5%A4%8D%E8%AF%95%E5%BD%95%E5%8F%96%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99",
+              "date": "2026-10-20"
+            }
+          ],
+          "pagination": "?page=2,3,...（每页约 25 条）",
+          "notes": "通用解析器直接可用；条目数含侧栏『该校相关通知』链接，正文列表约 25 条/页"
+        }
+      ],
+      "api_endpoint": null,
+      "notes": "服务端渲染 HTML，requests 直接可得。三个栏目分别对应 夏令营/预推免/推免 三个阶段，每页约 25 条，分页 ?page=N（夏令营已见 page=75，存量大）。条目含 标题+站内详情链接+日期；覆盖全国各校各学科，含数学学院条目（如南航数学学院、中南财大统计与数学学院、吉大数学等）。注意：详情页是站内元数据页（含学院/截止日期/发布时间），『完整通知和官方原文』需登录才能看，列表链接不直指原校通知。"
+    },
+    {
+      "name": "申研派·保研夏令营通知合集（GitHub 仓库）",
+      "short": "awesome-summer-camp",
+      "homepage": "https://github.com/shenyanpai/awesome-summer-camp-2026",
+      "status": "ok",
+      "encoding": "utf-8",
+      "list_pages": [
+        {
+          "column": "理工类·按截止日期",
+          "url": "https://cdn.jsdelivr.net/gh/shenyanpai/awesome-summer-camp-2026@main/README-理工类-截止日期.md",
+          "extractor_ok": true,
+          "item_count": 995,
+          "list_selector": null,
+          "sample_items": [
+            {
+              "title": "2026年南京航空航天大学数学学院2026年优秀大学生开放日报名通知",
+              "url": "https://math.nuaa.edu.cn/2026/0602/c17253a400704/page.htm",
+              "date": "2026-09-10"
+            },
+            {
+              "title": "2026年中南财经政法大学信息工程学院2026年“信工Plus”优秀本科生研招开放日研学宣传活动",
+              "url": "https://xagx.zuel.edu.cn/2026/0703/c3402a435133/page.htm",
+              "date": "2026-09-05"
+            },
+            {
+              "title": "2026年重庆大学航空航天学院2026年优秀大学生学术开放日活动通知",
+              "url": "https://ae.cqu.edu.cn/info/1313/9117.htm",
+              "date": "2026-08-31"
+            }
+          ],
+          "pagination": null,
+          "notes": "markdown 表格需正则解析（HTML 通用解析器不适用，故 extractor_ok 标记为正则可行）；~~日期~~ 划线=已截止。同类文件还有 README-理工类.md（按学校）、README-截止日期.md（全部学科）"
+        }
+      ],
+      "api_endpoint": "https://api.github.com/repos/shenyanpai/awesome-summer-camp-2026",
+      "notes": "255 star，2026 季持续更新（最后 push 2026-09-23），内容=保研通知网(baoyantongzhi.com)同源的汇总。全部为 markdown 表格：| 截止日期 | 学校 | [标题](原校官网链接) |，正则一行即可解析，链接直指各校学院官网原通知。理工类文件中含『数学』行 49 条（南航数学、江南大学数学、中南大学数统、大连理工数学科学学院等）。raw.githubusercontent.com 本网络不可达，改用 jsDelivr 镜像同样可 GET；api.github.com 返回 JSON 元数据（返回结构示例：{\"name\":\"awesome-summer-camp-2026\",\"default_branch\":\"main\",\"pushed_at\":\"2026-09-23T01:37:47Z\",...}）。注意：每年换新仓库（2027 年会是 awesome-summer-camp-2027），文件名含中文需 URL 编码。"
+    },
+    {
+      "name": "中国研究生招生信息网（研招网）·院校政策",
+      "short": "chsi-yxzc",
+      "homepage": "https://yz.chsi.com.cn/",
+      "status": "ok",
+      "encoding": "utf-8",
+      "list_pages": [
+        {
+          "column": "院校政策",
+          "url": "https://yz.chsi.com.cn/kyzx/yxzc/",
+          "extractor_ok": true,
+          "item_count": 79,
+          "list_selector": null,
+          "sample_items": [
+            {
+              "title": "宁波诺丁汉大学2027年硕士研究生招生",
+              "url": "https://mp.weixin.qq.com/s/Wy2ScGkHwtDpHYGXWbpO3A",
+              "date": "2026-12-09"
+            },
+            {
+              "title": "香港教育大学“养老服务管理与社会治理社会科学硕士”课程招生信息",
+              "url": "https://aapsef.eduhk.hk/zhs/study/prospective-students/academic-programmes/MSSECSMSG",
+              "date": "2026-11-27"
+            },
+            {
+              "title": "2027年温州肯恩大学研究生专业|特殊教育学硕士Special Education(M.A.)",
+              "url": "https://mp.weixin.qq.com/s/-ntJlExArKb4WKIje7YvuA",
+              "date": "2026-11-19"
+            }
+          ],
+          "pagination": "?start=20,40,...（步长约 20，已验证 ?start=20 可用）",
+          "notes": "通用解析器直接可用；条目数含右侧侧栏，正文列表约 20 条/页"
+        }
+      ],
+      "api_endpoint": null,
+      "notes": "官方站、免费、无登录。汇总全国各校研招通知（招生简章/院校政策），5-7 月夏令营季会大量出现『XX大学XX学院优秀大学生夏令营』类通知，不按学科分栏，需按标题关键词（数学/夏令营/推免/优秀大学生）自行过滤。链接目标混合：部分是研招网转载页，部分直接跳各校官网或 mp.weixin.qq.com 微信图文。实测注意：yz.chsi.com.cn 偶发 DNS 解析失败，重试即可。同站栏目还有 /kyzx/kydt/（资讯）。"
+    }
+  ],
+  "rejected": [
+    {
+      "name": "保研通知网",
+      "homepage": "https://www.baoyantongzhi.com/notice",
+      "reason": "React SPA（/static/js/index-*.js），列表由 JS 拉取；实测其后端 https://api.baoyantongzhi.com/api/notices 等路径未带鉴权均返回 401 {\"msg\":\"无访问权限\"}。数据与其 GitHub 仓库 awesome-summer-camp-2026 同源，直接收 GitHub 仓库即可"
+    },
+    {
+      "name": "保研人",
+      "homepage": "https://www.baoyan.club",
+      "reason": "DNS 解析失败（域名失效），不可达"
+    },
+    {
+      "name": "保研论坛（byrbbs 旧域）",
+      "homepage": "http://bbs.byrbbs.com",
+      "reason": "DNS 解析失败；论坛现域为 www.eeban.com（见下）"
+    },
+    {
+      "name": "保研论坛 eeban",
+      "homepage": "https://www.eeban.com/",
+      "reason": "Discuz 服务端渲染可 GET，但内容是论坛帖子流（163 条里大量灌水帖和用户主页链接）；通知类版块『招生简章专区』『理科工科版』当前仅剩几条置顶/权限帖，通用与 #threadlist 选择器均提取不到有效通知标题；真题资料类需阅读权限/积分。噪声过大，不适合做通知源"
+    },
+    {
+      "name": "保研人学院",
+      "homepage": "https://www.baoyanren.com",
+      "reason": "首页仅 635 字节 SPA 壳，内容由 JS 渲染，requests 拿不到条目"
+    },
+    {
+      "name": "保研信息平台",
+      "homepage": "https://baoyanxinxi.com",
+      "reason": "服务端返回 57KB 壳页但数据由 JS 加载，通用解析器仅得 1 条站内链接；疑似完整数据要登录"
+    },
+    {
+      "name": "CS-BAOYAN 保研DDL",
+      "homepage": "https://ddl.csbaoyan.top",
+      "reason": "1.7KB SPA 壳页（JS 渲染）；且学科范围仅计算机/软件，不含数学，不符合覆盖要求"
+    },
+    {
+      "name": "高顿去保研",
+      "homepage": "https://baoyan.gaodun.com/",
+      "reason": "服务端渲染可 GET，但首页/栏目为课程推广页与小程序导流，无通知列表条目"
+    }
+  ]
+}

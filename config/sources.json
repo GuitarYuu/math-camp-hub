@@ -1,0 +1,544 @@
+{
+ "_说明": [
+  "每个源：id / name(学院名) / short(简称徽标) / homepage / lists(要抓的栏目页)。",
+  "lists 里每项：url 必填；column 栏目名；selector 可选（通用解析器识别不了时指定 CSS 选择器）；",
+  "  type 可选：markdown = Markdown 汇总表，embedded_json = 页面内嵌 JSON（配 var 指定变量名）；optional = true 表示抓不到也不算失败。",
+  "源级可选项：link_must_match / link_must_not_match（URL 正则）、title_must_match（标题正则，聚合站用来只留数学相关）、",
+  "  school_from_title（从标题里取\"XX大学数学学院\"当学校名）、encoding（强制编码）、enabled（false 可临时停用）。",
+  "新增学校：用 python tools/map_sites.py 或 python tools/probe_list.py <栏目页URL> 确认能提取到条目，再加进来即可。"
+ ],
+ "sources": [
+  {
+   "id": "pku",
+   "name": "北京大学数学科学学院",
+   "short": "北大",
+   "homepage": "https://www.math.pku.edu.cn/",
+   "lists": [
+    {
+     "url": "https://www.math.pku.edu.cn/zygg/index.htm",
+     "column": "重要公告"
+    }
+   ]
+  },
+  {
+   "id": "thu",
+   "name": "清华大学数学科学系",
+   "short": "清华",
+   "homepage": "https://math.tsinghua.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.tsinghua.edu.cn/zsjy.htm",
+     "column": "招生就业"
+    },
+    {
+     "url": "https://math.tsinghua.edu.cn/xwgg.htm",
+     "column": "通知公告"
+    }
+   ]
+  },
+  {
+   "id": "bnu",
+   "name": "北京师范大学数学科学学院",
+   "short": "北师大",
+   "homepage": "https://math.bnu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.bnu.edu.cn/xygg/index.htm",
+     "column": "学院公告"
+    }
+   ]
+  },
+  {
+   "id": "ruc",
+   "name": "中国人民大学数学学院",
+   "short": "人大",
+   "homepage": "http://math.ruc.edu.cn/",
+   "lists": [
+    {
+     "url": "http://math.ruc.edu.cn/rcpy/ssyjs/index.htm",
+     "column": "硕士研究生"
+    },
+    {
+     "url": "http://math.ruc.edu.cn/rcpy/bsyjs/index.htm",
+     "column": "博士研究生"
+    }
+   ]
+  },
+  {
+   "id": "buaa",
+   "name": "北京航空航天大学数学科学学院",
+   "short": "北航",
+   "homepage": "https://math.buaa.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.buaa.edu.cn/xwdt/gggs.htm",
+     "column": "公告公示"
+    }
+   ]
+  },
+  {
+   "id": "bit",
+   "name": "北京理工大学数学与统计学院",
+   "short": "北理工",
+   "homepage": "https://math.bit.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.bit.edu.cn/tzgg/index.htm",
+     "column": "通知公告"
+    }
+   ]
+  },
+  {
+   "id": "nankai",
+   "name": "南开大学数学科学学院",
+   "short": "南开",
+   "homepage": "https://math.nankai.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.nankai.edu.cn/tzgg_34414/list.htm",
+     "column": "通知公告"
+    },
+    {
+     "url": "https://math.nankai.edu.cn/yjszs/list.htm",
+     "column": "研究生招生"
+    },
+    {
+     "url": "https://math.nankai.edu.cn/tzgg_34402/list.htm",
+     "column": "研究生通知公告"
+    }
+   ]
+  },
+  {
+   "id": "amss",
+   "name": "中国科学院数学与系统科学研究院",
+   "short": "中科院",
+   "homepage": "https://amss.cas.cn/",
+   "lists": [
+    {
+     "url": "https://amss.cas.cn/admission/sszs/tzgg/",
+     "column": "招生通知公告"
+    },
+    {
+     "url": "https://amss.cas.cn/admission/zsxm/xly/",
+     "column": "夏令营"
+    },
+    {
+     "url": "https://amss.cas.cn/admission/zsxm/gxzs/",
+     "column": "招生项目"
+    },
+    {
+     "url": "https://amss.cas.cn/admission/bszs/tzgg/",
+     "column": "博士通知公告"
+    }
+   ]
+  },
+  {
+   "id": "fudan",
+   "name": "复旦大学数学科学学院",
+   "short": "复旦",
+   "homepage": "https://math.fudan.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.fudan.edu.cn/30286/list.htm",
+     "column": "通知公告"
+    },
+    {
+     "url": "https://math.fudan.edu.cn/30374/list.htm",
+     "column": "招生资讯"
+    }
+   ]
+  },
+  {
+   "id": "sjtu",
+   "name": "上海交通大学数学科学学院",
+   "short": "上交",
+   "homepage": "https://math.sjtu.edu.cn/",
+   "link_must_match": "gonggaoshow",
+   "lists": [
+    {
+     "url": "https://math.sjtu.edu.cn/Default/index",
+     "column": "通知公告"
+    }
+   ]
+  },
+  {
+   "id": "tongji",
+   "name": "同济大学数学科学学院",
+   "short": "同济",
+   "homepage": "https://math.tongji.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.tongji.edu.cn/yjspy/zsgz/yjszs.htm",
+     "column": "研究生招生"
+    },
+    {
+     "url": "https://math.tongji.edu.cn/index/xxgg.htm",
+     "column": "信息公告"
+    }
+   ]
+  },
+  {
+   "id": "ecnu",
+   "name": "华东师范大学数学科学学院",
+   "short": "华东师大",
+   "homepage": "https://math.ecnu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.ecnu.edu.cn/announcementlist.html",
+     "column": "通知公告"
+    }
+   ]
+  },
+  {
+   "id": "zju",
+   "name": "浙江大学数学科学学院",
+   "short": "浙大",
+   "homepage": "http://www.math.zju.edu.cn/",
+   "lists": [
+    {
+     "url": "http://www.math.zju.edu.cn/yjsxxgg/list.htm",
+     "column": "研究生信息公告"
+    },
+    {
+     "url": "http://www.math.zju.edu.cn/xsky_xxgg/list.htm",
+     "column": "信息公告"
+    },
+    {
+     "url": "http://www.math.zju.edu.cn/zytz_95555/list.htm",
+     "column": "重要通知"
+    }
+   ]
+  },
+  {
+   "id": "nju",
+   "name": "南京大学数学学院",
+   "short": "南大",
+   "homepage": "https://math.nju.edu.cn/",
+   "lists": [
+    {
+     "url": "http://math.nju.edu.cn/sy/yxgg/index.html",
+     "column": "学院公告",
+     "type": "embedded_json",
+     "var": "dataList"
+    }
+   ]
+  },
+  {
+   "id": "ustc",
+   "name": "中国科学技术大学数学科学学院",
+   "short": "中科大",
+   "homepage": "https://math.ustc.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.ustc.edu.cn/tzgg/list.htm",
+     "column": "通知公告"
+    },
+    {
+     "url": "https://math.ustc.edu.cn/tzgg/list2.htm",
+     "column": "通知公告(第2页)",
+     "optional": true
+    },
+    {
+     "url": "https://math.ustc.edu.cn/tzgg/list3.htm",
+     "column": "通知公告(第3页)",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "sdu",
+   "name": "山东大学数学学院",
+   "short": "山大",
+   "homepage": "https://www.math.sdu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://www.math.sdu.edu.cn/yjsjy/tzgg.htm",
+     "column": "研究生教育通知公告"
+    },
+    {
+     "url": "https://www.math.sdu.edu.cn/ywxx/tzgg.htm",
+     "column": "通知公告"
+    }
+   ]
+  },
+  {
+   "id": "sysu",
+   "name": "中山大学数学学院",
+   "short": "中大",
+   "homepage": "https://math.sysu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.sysu.edu.cn/recruit",
+     "column": "招生"
+    },
+    {
+     "url": "https://math.sysu.edu.cn/taxonomy/term/109",
+     "column": "研究生教育"
+    }
+   ]
+  },
+  {
+   "id": "whu",
+   "name": "武汉大学数学与统计学院",
+   "short": "武大",
+   "homepage": "https://maths.whu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://maths.whu.edu.cn/rcpy/yjsjy.htm",
+     "column": "研究生教育"
+    },
+    {
+     "url": "https://maths.whu.edu.cn/xxgongkai/gsgg.htm",
+     "column": "公示公告"
+    }
+   ]
+  },
+  {
+   "id": "hust",
+   "name": "华中科技大学数学与统计学院",
+   "short": "华科",
+   "homepage": "https://maths.hust.edu.cn/",
+   "lists": [
+    {
+     "url": "https://maths.hust.edu.cn/yjsjy/tzgg1.htm",
+     "column": "研究生通知公告"
+    },
+    {
+     "url": "https://maths.hust.edu.cn/yjsjy/yjszs.htm",
+     "column": "研究生招生"
+    }
+   ]
+  },
+  {
+   "id": "xmu",
+   "name": "厦门大学数学科学学院",
+   "short": "厦大",
+   "homepage": "https://math.xmu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.xmu.edu.cn/yjsjy/zsgz.htm",
+     "column": "招生工作"
+    },
+    {
+     "url": "https://math.xmu.edu.cn/xydt/tzgg.htm",
+     "column": "通知公告"
+    }
+   ]
+  },
+  {
+   "id": "sustech",
+   "name": "南方科技大学数学系",
+   "short": "南科大",
+   "homepage": "https://math.sustech.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.sustech.edu.cn/announce.html",
+     "column": "通知公告"
+    }
+   ]
+  },
+  {
+   "id": "tju",
+   "name": "天津大学数学学院",
+   "short": "天大",
+   "homepage": "https://math.tju.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.tju.edu.cn/index/tztg.htm",
+     "column": "通知通告"
+    }
+   ]
+  },
+  {
+   "id": "xjtu",
+   "name": "西安交通大学数学与统计学院",
+   "short": "西交",
+   "homepage": "https://math.xjtu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.xjtu.edu.cn/index/tzgg1.htm",
+     "column": "通知公告"
+    }
+   ]
+  },
+  {
+   "id": "hit",
+   "name": "哈尔滨工业大学数学学院",
+   "short": "哈工大",
+   "homepage": "https://math.hit.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.hit.edu.cn/10232/list.htm",
+     "column": "通知公告"
+    },
+    {
+     "url": "https://math.hit.edu.cn/zsjy/list.htm",
+     "column": "招生就业"
+    },
+    {
+     "url": "https://math.hit.edu.cn/10232/list2.htm",
+     "column": "通知公告(第2页)",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "jlu",
+   "name": "吉林大学数学学院",
+   "short": "吉大",
+   "homepage": "https://math.jlu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.jlu.edu.cn/xsyd1/yjsgl.htm",
+     "column": "研究生管理"
+    }
+   ]
+  },
+  {
+   "id": "dlut",
+   "name": "大连理工大学数学科学学院",
+   "short": "大工",
+   "homepage": "https://math.dlut.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.dlut.edu.cn/yjsjy/yjszs.htm",
+     "column": "研究生招生"
+    },
+    {
+     "url": "https://math.dlut.edu.cn/yjsjy/tzgg.htm",
+     "column": "研究生通知公告"
+    }
+   ]
+  },
+  {
+   "id": "nwpu",
+   "name": "西北工业大学数学与统计学院",
+   "short": "西工大",
+   "homepage": "https://math.nwpu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.nwpu.edu.cn/tzgg/tzgg.htm",
+     "column": "通知公告"
+    }
+   ]
+  },
+  {
+   "id": "lzu",
+   "name": "兰州大学数学与统计学院",
+   "short": "兰大",
+   "homepage": "https://math.lzu.edu.cn/",
+   "lists": [
+    {
+     "url": "https://math.lzu.edu.cn/yjsjy/zsgz.htm",
+     "column": "招生工作"
+    },
+    {
+     "url": "https://math.lzu.edu.cn/ywxx/ywgk.htm",
+     "column": "院务信息"
+    }
+   ]
+  },
+  {
+   "id": "scu",
+   "name": "四川大学数学学院",
+   "short": "川大",
+   "homepage": "https://math.scu.edu.cn/",
+   "enabled": false,
+   "_备注": "站点使用瑞数反爬（返回 202 + 混淆 JS 挑战），纯 requests 无法通过；需要浏览器渲染才能支持",
+   "lists": [
+    {
+     "url": "https://math.scu.edu.cn/",
+     "column": "首页"
+    }
+   ]
+  },
+  {
+   "id": "awesome-camp",
+   "name": "申研派·夏令营通知汇总",
+   "short": "汇总",
+   "homepage": "https://github.com/shenyanpai/awesome-summer-camp-2026",
+   "title_must_match": "数学|数理|数统|概率|运筹|科学计算|应用数学|金融数学|信息与计算科学",
+   "school_from_title": true,
+   "_备注": "GitHub 上按年维护的全国保研夏令营通知汇总表，链接直达各校原通知；每年春天换新仓库名（2027 → awesome-summer-camp-2027）",
+   "lists": [
+    {
+     "url": "https://cdn.jsdelivr.net/gh/shenyanpai/awesome-summer-camp-2026@main/README-%E6%88%AA%E6%AD%A2%E6%97%A5%E6%9C%9F.md",
+     "column": "按截止日期",
+     "type": "markdown"
+    },
+    {
+     "url": "https://cdn.jsdelivr.net/gh/shenyanpai/awesome-summer-camp-2027@main/README-%E6%88%AA%E6%AD%A2%E6%97%A5%E6%9C%9F.md",
+     "column": "按截止日期(2027)",
+     "type": "markdown",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "baoyanzhan",
+   "name": "保研站·通知聚合",
+   "short": "保研站",
+   "homepage": "https://baoyanzhan.com/",
+   "title_must_match": "数学|数理|数统|概率|运筹|科学计算|应用数学|金融数学|信息与计算科学",
+   "school_from_title": true,
+   "_备注": "全学科聚合站，三个栏目各取前 3 页；详情页在站内，原通知需登录查看",
+   "lists": [
+    {
+     "url": "https://baoyanzhan.com/notices/summer-camp?page=1",
+     "column": "夏令营"
+    },
+    {
+     "url": "https://baoyanzhan.com/notices/summer-camp?page=2",
+     "column": "夏令营"
+    },
+    {
+     "url": "https://baoyanzhan.com/notices/summer-camp?page=3",
+     "column": "夏令营"
+    },
+    {
+     "url": "https://baoyanzhan.com/notices/pre-recommendation?page=1",
+     "column": "预推免"
+    },
+    {
+     "url": "https://baoyanzhan.com/notices/pre-recommendation?page=2",
+     "column": "预推免"
+    },
+    {
+     "url": "https://baoyanzhan.com/notices/pre-recommendation?page=3",
+     "column": "预推免"
+    },
+    {
+     "url": "https://baoyanzhan.com/notices/recommendation?page=1",
+     "column": "推免"
+    },
+    {
+     "url": "https://baoyanzhan.com/notices/recommendation?page=2",
+     "column": "推免"
+    },
+    {
+     "url": "https://baoyanzhan.com/notices/recommendation?page=3",
+     "column": "推免"
+    }
+   ]
+  },
+  {
+   "id": "chsi",
+   "name": "研招网·院校政策",
+   "short": "研招网",
+   "homepage": "https://yz.chsi.com.cn/kyzx/yxzc/",
+   "title_must_match": "数学|数理|数统|概率|运筹|科学计算|应用数学|金融数学|信息与计算科学",
+   "school_from_title": true,
+   "_备注": "官方站，全学科混合，按标题只留数学相关；偶发 DNS 解析失败，重试即可",
+   "lists": [
+    {
+     "url": "https://yz.chsi.com.cn/kyzx/yxzc/",
+     "column": "院校政策"
+    },
+    {
+     "url": "https://yz.chsi.com.cn/kyzx/yxzc/?start=20",
+     "column": "院校政策"
+    }
+   ]
+  }
+ ]
+}

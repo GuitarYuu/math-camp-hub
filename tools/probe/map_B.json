@@ -1,0 +1,267 @@
+[
+ {
+  "id": "zju",
+  "name": "浙江大学数学科学学院",
+  "homepage": "http://www.math.zju.edu.cn/",
+  "lists": [
+   {
+    "column": "研究生招生",
+    "url": "http://www.math.zju.edu.cn/yjszs/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 33485
+   },
+   {
+    "column": "研究生",
+    "url": "http://www.math.zju.edu.cn/yjsxxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 47081
+   },
+   {
+    "column": "研究生培养",
+    "url": "http://www.math.zju.edu.cn/yjspy/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 34387
+   },
+   {
+    "column": "浙江大学研究生院",
+    "url": "http://grs.zju.edu.cn/",
+    "status": 0,
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.grs.zju.edu.cn', port=443): Max retries exceeded with url: / (Caused by N",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 0
+   },
+   {
+    "column": "信息公告",
+    "url": "http://www.math.zju.edu.cn/xsky_xxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 46694
+   },
+   {
+    "column": "信息公告",
+    "url": "http://www.math.zju.edu.cn/xxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 1,
+    "sample": [
+     {
+      "title": "数学科学学院2026届本科生毕业论文答辩安排 数学科学学院2026届本科毕业论文答辩拟定于 -22日期间举行。具体安排请",
+      "url": "http://www.math.zju.edu.cn/2026/0514/c38077a3162772/page.htm",
+      "date": "2026-05-20"
+     }
+    ],
+    "len": 49090
+   },
+   {
+    "column": "本科招生",
+    "url": "http://www.math.zju.edu.cn/bkzs/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 36954
+   },
+   {
+    "column": "研究生招生>研究生",
+    "url": "http://www.math.zju.edu.cn/yjsxxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 47081
+   },
+   {
+    "column": "研究生招生>研究生培养",
+    "url": "http://www.math.zju.edu.cn/yjspy/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 34387
+   },
+   {
+    "column": "研究生招生>信息公告",
+    "url": "http://www.math.zju.edu.cn/xsky_xxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 46694
+   },
+   {
+    "column": "研究生>研究生招生",
+    "url": "http://www.math.zju.edu.cn/yjszs/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 33485
+   },
+   {
+    "column": "研究生>研究生培养",
+    "url": "http://www.math.zju.edu.cn/yjspy/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 34387
+   },
+   {
+    "column": "研究生>浙江大学研究生院",
+    "url": "http://grs.zju.edu.cn/",
+    "status": 0,
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.grs.zju.edu.cn', port=443): Max retries exceeded with url: / (Caused by N",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 0
+   },
+   {
+    "column": "研究生培养>研究生招生",
+    "url": "http://www.math.zju.edu.cn/yjszs/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 33485
+   },
+   {
+    "column": "研究生培养>研究生",
+    "url": "http://www.math.zju.edu.cn/yjsxxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 47081
+   },
+   {
+    "column": "研究生培养>信息公告",
+    "url": "http://www.math.zju.edu.cn/xsky_xxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 46694
+   },
+   {
+    "column": "信息公告>研究生招生",
+    "url": "http://www.math.zju.edu.cn/yjszs/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 33485
+   },
+   {
+    "column": "信息公告>研究生",
+    "url": "http://www.math.zju.edu.cn/yjsxxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 47081
+   },
+   {
+    "column": "信息公告>研究生培养",
+    "url": "http://www.math.zju.edu.cn/yjspy/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 34387
+   },
+   {
+    "column": "信息公告>研究生招生",
+    "url": "http://www.math.zju.edu.cn/yjszs/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 33485
+   },
+   {
+    "column": "信息公告>研究生",
+    "url": "http://www.math.zju.edu.cn/yjsxxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 47081
+   },
+   {
+    "column": "信息公告>研究生培养",
+    "url": "http://www.math.zju.edu.cn/yjspy/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 34387
+   },
+   {
+    "column": "本科招生>研究生招生",
+    "url": "http://www.math.zju.edu.cn/yjszs/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 33485
+   },
+   {
+    "column": "本科招生>研究生",
+    "url": "http://www.math.zju.edu.cn/yjsxxgg/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 47081
+   },
+   {
+    "column": "本科招生>研究生培养",
+    "url": "http://www.math.zju.edu.cn/yjspy/list.htm",
+    "status": 200,
+    "error": "",
+    "encoding": "",
+    "count": 0,
+    "sample": [],
+    "len": 34387
+   }
+  ],
+  "error": "",
+  "home_items": 63
+ }
+]

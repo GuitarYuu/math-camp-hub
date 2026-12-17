@@ -1,0 +1,13 @@
+{
+  "crawl_times": ["08:30", "18:00"],
+  "max_age_days": 90,
+  "site_url": "",
+  "server": {"host": "0.0.0.0", "port": 8000},
+  "push": {
+    "serverchan": {"enabled": false, "sendkey": "在 https://sct.ftqq.com 领取"},
+    "bark": {"enabled": false, "url": "https://api.day.app/你的key"},
+    "ntfy": {"enabled": false, "server": "https://ntfy.sh", "topic": "自己起一个别人猜不到的名字"},
+    "webhook": {"enabled": false, "type": "wecom", "url": "群机器人的 Webhook 地址"},
+    "email": {"enabled": false, "smtp_host": "smtp.qq.com", "smtp_port": 465, "user": "你的QQ邮箱", "password": "邮箱授权码（不是登录密码）", "to": ["收件邮箱"]}
+  }
+}

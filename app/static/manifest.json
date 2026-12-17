@@ -1,0 +1,14 @@
+{
+  "name": "数学保研营 · 夏令营/学术营通知聚合",
+  "short_name": "数学保研营",
+  "description": "每日自动抓取各高校数学学院夏令营、学术营、推免等研究生招生通知",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#f5f6fa",
+  "theme_color": "#4f46e5",
+  "lang": "zh-CN",
+  "icons": [
+    {"src": "static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}

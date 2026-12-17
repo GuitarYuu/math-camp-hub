@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<meta name="description" content="每日自动抓取各高校数学学院夏令营、学术营、推免等研究生招生通知">
+<title>数学保研营 · 夏令营/学术营通知聚合</title>
+<link rel="manifest" href="static/manifest.json">
+<link rel="icon" href="static/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="static/icon.svg">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="static/icon.svg" alt="" class="logo" width="40" height="40">
+    <div>
+      <h1>数学保研营</h1>
+      <p id="subtitle">每日自动抓取各高校数学学院招生通知</p>
+    </div>
+  </div>
+  <button id="refresh" class="icon-btn" aria-label="立即抓取" title="立即抓取">
+    <svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg>
+  </button>
+</header>
+
+<nav class="cats" id="cats" aria-label="类别筛选"></nav>
+
+<div class="toolbar">
+  <select id="school" aria-label="学校筛选"></select>
+  <div class="ranges" id="ranges"></div>
+</div>
+<div class="searchbar">
+  <input id="q" type="search" placeholder="搜索标题，如：直博、应用统计、线性代数…" autocomplete="off">
+</div>
+
+<main id="list"></main>
+<div id="empty" class="empty" hidden>
+  <div class="empty-icon">∑</div>
+  <p id="empty-text">没有匹配的通知</p>
+</div>
+
+<footer class="foot">
+  <p>数据来自各高校数学学院官网，每天自动抓取并筛选与研究生招生相关的通知。</p>
+  <p><a href="#" id="status-link">抓取状态与数据来源</a></p>
+</footer>
+
+<section id="sheet" class="sheet" hidden aria-label="抓取状态">
+  <div class="sheet-mask" data-close></div>
+  <div class="sheet-body">
+    <div class="sheet-head">
+      <h2>抓取状态</h2>
+      <button class="icon-btn" data-close aria-label="关闭">✕</button>
+    </div>
+    <div id="sheet-content"><p class="muted">加载中…</p></div>
+  </div>
+</section>
+
+<div id="toast" class="toast" hidden></div>
+<script src="static/app.js"></script>
+</body>
+</html>

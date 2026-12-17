@@ -1,0 +1,14 @@
+# 含推送密钥，不要提交
+config/settings.json
+
+# 本地运行产物（notices.db 需要提交：GitHub Actions 靠它保存已收录的通知）
+data/*.log
+data/notices.db-wal
+data/notices.db-shm
+dist/
+
+__pycache__/
+*.pyc
+tools/probe/tmp_*.py
+.vscode/
+.idea/
